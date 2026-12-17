@@ -2,7 +2,7 @@
 
 Analisis 149.116 transaksi dari tiga toko kopi di New York untuk memahami tren penjualan, produk dan jam tersibuk, serta peluang menaikkan revenue. Dikerjakan dengan **MySQL** (validasi dan analisis) dan **Excel** (dashboard interaktif dengan PivotTable, PivotChart, dan slicer).
 
-![Dashboard](dashboard.png)
+![dashboard](dashboard.png.png)
 
 ## Pertanyaan bisnis
 
@@ -73,4 +73,4 @@ Angka di dashboard dicocokkan dengan hasil query SQL: total revenue $698.812,33,
 
 ## Kontak
 
-[Nama Kamu] | [tautan LinkedIn] | [email]
+[Safia Zulkarnain] | [www.linkedin.com/in/safia-zulkarnain-b5b473221] | [zulkarnainsafia@gmail.com]
