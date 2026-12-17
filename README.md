@@ -13,7 +13,7 @@ Analisis 149.116 transaksi dari tiga toko kopi di New York untuk memahami tren p
 
 ## Data
 
-- **Sumber:** [isi nama dan tautan sumber dataset, serta lisensinya]
+- **Sumber:** [https://app.mavenanalytics.io/datasets?search=Coffee+Shop+Sales ]
 - 149.116 baris transaksi, 1 Januari–30 Juni 2023, tiga toko (Astoria, Hell's Kitchen, Lower Manhattan), 80 produk dalam 9 kategori.
 - Tidak tersedia: data biaya/profit, ID pelanggan, dan ID keranjang belanja.
 - Dataset tidak diunggah ke repositori ini; silakan unduh dari sumber aslinya.
@@ -69,7 +69,7 @@ Angka di dashboard dicocokkan dengan hasil query SQL: total revenue $698.812,33,
 
 ## Studi kasus lengkap
 
-[tautan studi kasus: PDF di repositori ini atau tautan Drive]
+[https://drive.google.com/drive/folders/1jCcQhC0rHF0RPqPBMo_6y1vniZqSVa0T?usp=drive_link]
 
 ## Kontak
 
