@@ -2,7 +2,7 @@
 
 Analisis 149.116 transaksi dari tiga toko kopi di New York untuk memahami tren penjualan, produk dan jam tersibuk, serta peluang menaikkan revenue. Dikerjakan dengan **MySQL** (validasi dan analisis) dan **Excel** (dashboard interaktif dengan PivotTable, PivotChart, dan slicer).
 
-![dashboard](dashboard.png.png)
+![dashboard](dashboard.png.png.png)
 
 ## Pertanyaan bisnis
 
